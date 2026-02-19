@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>María José Ibáñez | Portfolio Personal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.5rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .form-input:focus {
+            border-color: #3b82f6;
+        }
+
+        .image-container {
+            position: relative;
+            max-width: 450px;
+            width: 100%;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            border-radius: 2rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border: 4px solid white;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tight text-blue-600">MJIG.</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#inicio" class="hover:text-blue-600 transition">Inicio</a>
+                <a href="#sobre-mi" class="hover:text-blue-600 transition">Sobre Mí</a>
+                <a href="#contacto" class="hover:text-blue-600 transition">Contacto</a>
+            </div>
+            <button class="md:hidden text-2xl" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Sección Inicio (Hero) -->
+    <section id="inicio" class="pt-32 pb-20 px-6 hero-gradient min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    María José <br>
+                    <span class="text-blue-600">Ibáñez González</span>
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 leading-relaxed">
+                    Especialista en Ofimática y Gestión. Comprometida con la excelencia operativa y el aprendizaje continuo para alcanzar resultados extraordinarios.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#contacto" class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition">
+                        Contactar
+                    </a>
+                    <a href="#sobre-mi" class="border border-slate-300 px-8 py-3 rounded-full font-semibold hover:bg-slate-100 transition">
+                        Ver más
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="image-container">
+                    <div class="absolute -inset-4 bg-blue-100 rounded-[2.5rem] -z-10 rotate-3 opacity-50"></div>
+                    [Imagen de María José Ibáñez González]
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi" class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Sobre Mí</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Aficiones -->
+                <div class="p-8 rounded-2xl bg-slate-50 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Aficiones</h3>
+                    <ul class="text-slate-600 space-y-2">
+                        <li>• Innovación Tecnológica</li>
+                        <li>• Lectura y Aprendizaje</li>
+                        <li>• Senderismo y Naturaleza</li>
+                        <li>• Fotografía Digital</li>
+                    </ul>
+                </div>
+
+                <!-- Objetivos -->
+                <div class="p-8 rounded-2xl bg-slate-50 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Objetivos</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Mi meta principal es liderar la transformación digital en entornos administrativos, optimizando procesos mediante herramientas de ofimática avanzada.
+                    </p>
+                </div>
+
+                <!-- Resultados -->
+                <div class="p-8 rounded-2xl bg-slate-50 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Resultados</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        He logrado reducir tiempos de procesamiento en un 30% mediante la implementación de plantillas automatizadas y flujos de trabajo eficientes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16">
+                <!-- Info de Contacto -->
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">Hablemos</h2>
+                    <p class="text-slate-600 mb-8 text-lg">
+                        Estoy disponible para nuevos proyectos y colaboraciones. No dudes en contactarme por cualquiera de estos medios.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-white shadow rounded-full flex items-center justify-center text-blue-600">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <span class="text-lg">+34 610 454 025</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-white shadow rounded-full flex items-center justify-center text-blue-600">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <span class="text-lg">cursoofimat@gmail.com</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-12">
+                        <h4 class="font-bold mb-4">Redes Sociales</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white transition">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white transition">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white transition">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm">
+                    <form id="contactForm" class="space-y-6" onsubmit="handleSubmit(event)">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Nombre Completo</label>
+                            <input type="text" class="form-input" placeholder="Tu nombre..." required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Correo Electrónico</label>
+                            <input type="email" class="form-input" placeholder="tu@email.com" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Mensaje</label>
+                            <textarea class="form-input h-32" placeholder="¿En qué puedo ayudarte?" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-slate-900 text-white py-4 rounded-xl font-bold hover:bg-slate-800 transition">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                    <div id="successMsg" class="hidden mt-4 p-4 bg-green-100 text-green-700 rounded-xl text-center">
+                        ¡Mensaje enviado con éxito! Me pondré en contacto pronto.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-200 text-center text-slate-500">
+        <p>© 2024 María José Ibáñez González. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        function handleSubmit(e) {
+            e.preventDefault();
+            document.getElementById('contactForm').classList.add('hidden');
+            document.getElementById('successMsg').classList.remove('hidden');
+        }
+
+        // Navegación móvil simple
+        const btn = document.getElementById('menu-btn');
+        btn.addEventListener('click', () => {
+            console.log('Menú clickeado');
+        });
+    </script>
+</body>
+</html>
